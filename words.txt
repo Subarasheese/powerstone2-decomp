@@ -1,5 +1,5 @@
 # Words pointers.py takes for addresses that are numbers: P <addr> or N <addr> (tools/1-2-baseline/pointers.py overrides).
-# These 304 hold byte, halfword or packed data (byte tables, 16-bit colours, packed structs) whose value happens to fall inside
+# These 222 hold byte, halfword or packed data (byte tables, 16-bit colours, packed structs) whose value happens to fall inside
 # the game code, at no function start, with no address of a listed function next to them. The comment gives the value and where
 # it lands: odd (no instruction starts there), on bytes no code reaches (a literal pool, padding), or on code mid-function.
 # Only words in the data are listed: a word inside the game code that points into its own function stays an address (0C02D168 is
@@ -81,7 +81,6 @@ N 0C256724   # 0C09ABFF FUN_0c09ab14+235, odd: no instruction address
 N 0C256824   # 0C0AA9FF FUN_0c0aa9f4+11, odd: no instruction address
 N 0C256A24   # 0C0AAB07 FUN_0c0aaa46+193, odd: no instruction address
 N 0C257564   # 0C0EA901 FUN_0c0ea80c+245, odd: no instruction address
-N 0C2595CC   # 0C086AD4 FUN_0c086a94+64, no code reaches it
 N 0C25D96C   # 0C081616 FUN_0c08159c+122, mid-function
 N 0C25F538   # 0C080408 FUN_0c080364+164, mid-function
 N 0C260A44   # 0C080408 FUN_0c080364+164, mid-function
@@ -103,87 +102,6 @@ N 0C274CA4   # 0C040700 FUN_0c04055c+420, mid-function
 N 0C277E0C   # 8C03FF8C FUN_0c03fef2+154, mid-function
 N 0C277E14   # 8C03FF8C FUN_0c03fef2+154, mid-function
 N 0C277E24   # 8C03FF8C FUN_0c03fef2+154, mid-function
-N 0C2883B4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2883B8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2883BC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2883CC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2883D0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2883D4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288420   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288424   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288428   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288454   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288468   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28848C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288490   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288494   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288498   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884AC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884B0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884B4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884B8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884BC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884C0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884C4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884C8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884CC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884D0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884D4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884D8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884DC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884E0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884E4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884E8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884EC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884F0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884F4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884F8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2884FC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288500   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288504   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288508   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28850C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288510   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288514   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288518   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28851C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288520   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288524   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288528   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28852C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288530   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288534   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288538   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28853C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288540   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288544   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288548   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28854C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288550   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288554   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288558   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28855C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288560   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288564   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288568   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28856C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288570   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288574   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288578   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28857C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288580   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288584   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288588   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28858C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288590   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288594   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C288598   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C28859C   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2885A0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2885A4   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2885A8   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2885AC   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
-N 0C2885B0   # 0C0F2FE8 FUN_0c0f2edc+268, no code reaches it
 N 0C2A69D4   # 0C058D20 FUN_0c058cdc+68, mid-function
 N 0C2A69D8   # 0C047FC2 FUN_0c047b98+1066, no code reaches it
 N 0C2A69E0   # 0C07AD0C FUN_0c07aca0+108, mid-function
