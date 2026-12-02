@@ -29419,7 +29419,7 @@ Functions whose C behaves like the original on every test case (`tools/equiv.py`
 - rescue: empty case
 - the cases run 63 of 63 instructions
 
-### FUN_0c03ad28 (`0C03AD28`, 176 bytes, `src/gen_ajb.c`)
+### FUN_0c03ad28 (`0C03AD28`, 176 bytes, `src/game/save/gen_ajb.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ajb/FUN_0c03ad28.json`
 - case 0
 - case 0
@@ -119252,7 +119252,8 @@ Functions whose C behaves like the original on every test case (`tools/equiv.py`
 - hand: tree s3 Ff Be
 - hand: tree slot 5 F0
 - hand: tree slot 5 F7
-- the cases run 1465 of 1465 instructions
+- the cases run 1463 of 1464 instructions
+- 24 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
 
 ### FUN_0c0bfba4 (`0C0BFBA4`, 394 bytes, `src/gen_ff.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ff/FUN_0c0bfba4.json`
@@ -278305,7 +278306,7 @@ Functions whose C behaves like the original on every test case (`tools/equiv.py`
 - busy -1
 - the cases run 30 of 30 instructions
 
-### buMountDisk (`0C2B2F80`, 32 bytes, `src/vt_sdk_k_2.c`)
+### buMountDisk (`0C2B2F80`, 32 bytes, `src/lib/cri/vt_sdk_k_2.c`)
 - equivalent on 2 development and 2 holdout cases, in `tests/vt_sdk_k_2/buMountDisk.json`
 - work set: mount
 - failed

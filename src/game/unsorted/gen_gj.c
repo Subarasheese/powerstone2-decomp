@@ -268,7 +268,6 @@ draw:
 #define BB(i) (*(signed char *)((i) * 0x3938 + 0xC535BB8))
 #define FF(i) (*(float *)((i) * 0x3938 + 0xC5325F8) > 0.0f)
 #define SEL(i) (LIVE(i) && (kind == 1 ? BB(i) == 0 : (*(signed char *)((i) * 0x3938 + 0xC535BB1) == *(signed char *)(a4 + 0x3719)) == (kind == 3)))
-#pragma noregalloc(FUN_0c0bedb2)
 int FUN_0c0bedb2(int a4)
 {
     volatile int idx;

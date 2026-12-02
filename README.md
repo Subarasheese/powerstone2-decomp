@@ -1,6 +1,6 @@
 # Power Stone 2 decomp
 
-![decomp progress](badges/progress.svg?p=100.0&b=100.0&a=61&s=4)
+![decomp progress](badges/progress.svg?p=100.0&b=100.0&a=61&s=8)
 
 A decompilation of the Dreamcast game **Power Stone 2** (USA), in progress. It rebuilds the game's executable
 `1ST_READ.BIN` byte for byte, and holds C for the game's own code that behaves like the original.
@@ -24,8 +24,8 @@ alone, except where they matched Power Stone 1.
 | | |
 |---|---|
 | Game code (`0C010000`-`0C1769D0`) | **all 5,623 functions Equivalent (100%)**, 1.28 MB |
-| Whole executable | 66.7% of functions, 76.9% of code bytes (the libraries count as not done) |
-| Test evidence | the cases run about half of the proven game code's instructions: a function is only as proven as its cases |
+| Whole executable | **all 9,694 functions that can be C have C (100%)**, 1,850,956 bytes; 1.2% have no C form (an instruction or a register convention C cannot express) |
+| Test evidence | the cases run 61.4% of the instructions of the functions that can be C: a function is only as proven as its cases |
 | Byte-matching C | 21 small units (22 functions, 292 bytes) linked from C; the rest is rebuilt from assembly (`bash build.sh` prints `MATCH`) |
 | Builds from C (`make c`) | not attempted yet (`status.txt`) |
 
@@ -53,7 +53,7 @@ for the checker and the generator (only the words its format consumes are compar
 - **A signature bug was fixed along the way.** The generator's argument scan counted a call as overwriting `r4`-`r7`
   before the call's delay slot ran, so a function that saves `r4` in the slot of its first `bsr` was given no integer
   argument. 83 functions had the wrong arity and 338 proven functions were written again.
-- **Names.** 8,546 of 8,990 functions are still `FUN_...`. Names come from signature matching against the sibling
+- **Names.** 8,398 of 9,812 functions are still `FUN_...`. Names come from signature matching against the sibling
   decomp's functions (exact masked code only), not from the SDK libraries, which this repo does not have.
 - Total test coverage is the weak spot. `gen_equiv --direct` (cases aimed at branches no case has taken) was run once
   on the functions under 60% coverage and raised it from 45.5% to 49.4% (it also exposed the signature bug above).
