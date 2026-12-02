@@ -17,7 +17,7 @@ int vmsfs_findnext(int d, int p);
 int vmsfs_xfind(int d, int p);
 int vmsfs_fisexist(int d, int p);
 int vmsfs_fgetsize(int d, int p);
-int vmsfs_setwork(int d);
+int vmsfs_setwork(int d, int work, int size);
 int buMount(int d);
 int kdGetDeviceInfo(int d);
 int gdFsTell(int h);
@@ -45,9 +45,9 @@ int convert_support(unsigned int x)
 
 
 
-int buMountDisk(int d)
+int buMountDisk(int d, int work, int size)
 {
-    int r = vmsfs_setwork(d);
+    int r = vmsfs_setwork(d, work, size);
 
     if (r)
         return r;

@@ -1,7 +1,7 @@
 /* Straight-line functions with calls and guards (batch gen_ajb): generated from the code and checked by tests. Calls are
    to the game or library function at the address, with the arguments in r4-r7 and fr4-fr11 as set. */
 
-int buMountDisk(int);
+int buMountDisk(int, int, int);
 int buUnmount(int);
 int FUN_0c03ad28(void);
 
@@ -57,7 +57,7 @@ int FUN_0c03ad28(void)
     if (v0_6) goto L_C03AD64;
     goto L_C03ADC4;
     L_C03AD9E:;
-    v0_6 = buMountDisk((*(int *)((v0_3 + 0x0))));
+    v0_6 = buMountDisk((*(int *)((v0_3 + 0x0))), (*(int *)(((int)stk + 0))), ((((*(int *)((v0_3 + 0xC))) << 8) << 1) + 0x20));
     R0 = (v0_6);
     if ((v0_6 != 0)) goto L_C03ADBC;
     *(unsigned int *)0xC3C9FB0 = 0x1;
